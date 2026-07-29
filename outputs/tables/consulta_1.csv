@@ -1,0 +1,525 @@
+Provincia,Departamento,Jardines,Población Jardin,Primarias,Población Primaria,Secundarios,Población Secundaria
+Buenos Aires,La Matanza,325.0,113641,333.0,225872,335.0,181212
+Buenos Aires,La Plata,232.0,37646,199.0,77998,206.0,67326
+Buenos Aires,Lomas de Zamora,162.0,37017,178.0,76967,191.0,65257
+Buenos Aires,General Pueyrredón,178.0,29666,169.0,62565,170.0,57730
+Buenos Aires,Quilmes,162.0,34636,146.0,70881,153.0,60085
+Buenos Aires,Almirante Brown,133.0,32199,137.0,67913,145.0,58227
+Buenos Aires,Moreno,118.0,36738,134.0,76357,134.0,60359
+Buenos Aires,Merlo,110.0,34982,120.0,71541,124.0,59718
+Buenos Aires,Lanús,120.0,20686,116.0,44506,114.0,39855
+Buenos Aires,Tigre,124.0,23557,111.0,51961,109.0,45401
+Buenos Aires,Pilar,105.0,24609,109.0,49944,102.0,41528
+Buenos Aires,Florencio Varela,98.0,32058,98.0,64455,102.0,52426
+Buenos Aires,General San Martín,100.0,20560,96.0,44539,95.0,39634
+Buenos Aires,Bahía Blanca,95.0,16142,94.0,33944,81.0,28746
+Buenos Aires,Avellaneda,120.0,16724,93.0,37082,78.0,32476
+Buenos Aires,Berazategui,101.0,18935,92.0,41462,96.0,35467
+Buenos Aires,San Miguel,87.0,17958,92.0,37035,96.0,30653
+Buenos Aires,Morón,102.0,13214,90.0,28780,86.0,26584
+Buenos Aires,San Isidro,97.0,12211,90.0,26323,88.0,25052
+Buenos Aires,Tres de Febrero,108.0,15595,87.0,33616,82.0,30170
+Buenos Aires,Malvinas Argentinas,78.0,18643,81.0,40319,86.0,34959
+Buenos Aires,Vicente López,106.0,10698,76.0,22610,69.0,21312
+Buenos Aires,Escobar,76.0,15798,75.0,31983,76.0,25714
+Buenos Aires,Olavarría,59.0,6232,73.0,13055,42.0,11526
+Buenos Aires,Esteban Echeverría,71.0,20006,71.0,41112,72.0,34241
+Buenos Aires,José C. Paz,55.0,21226,62.0,42316,62.0,34014
+Buenos Aires,Tandil,62.0,7045,60.0,14723,40.0,12884
+Buenos Aires,Pergamino,54.0,6177,56.0,12264,39.0,10389
+Buenos Aires,San Nicolás,51.0,8993,56.0,17845,50.0,15225
+Buenos Aires,Azul,37.0,3944,55.0,8219,27.0,7066
+Buenos Aires,San Fernando,65.0,8388,55.0,17900,48.0,15461
+Buenos Aires,Necochea,43.0,5024,51.0,10545,36.0,9347
+Buenos Aires,Chivilcoy,34.0,3571,50.0,7181,22.0,6479
+Buenos Aires,Luján,53.0,6007,49.0,12341,37.0,10388
+Buenos Aires,25 de Mayo,38.0,1918,47.0,3733,17.0,3238
+Buenos Aires,Hurlingham,47.0,8517,46.0,18866,48.0,16751
+Buenos Aires,Trenque Lauquen,41.0,2828,46.0,5326,17.0,4442
+Buenos Aires,Junín,42.0,5416,46.0,10433,34.0,8728
+Buenos Aires,Ituzaingó,50.0,7849,45.0,17692,49.0,16004
+Buenos Aires,Zárate,45.0,7142,45.0,15431,37.0,13300
+Buenos Aires,Ezeiza,51.0,12616,44.0,25615,44.0,21089
+Buenos Aires,Tres Arroyos,35.0,3100,43.0,6392,22.0,5392
+Buenos Aires,San Pedro,30.0,4118,42.0,8283,24.0,7113
+Buenos Aires,Campana,40.0,5891,42.0,12587,42.0,10846
+Buenos Aires,Lincoln,31.0,2457,41.0,4674,18.0,4080
+Buenos Aires,Mercedes,40.0,3947,41.0,7882,25.0,6753
+Buenos Aires,Las Flores,15.0,1418,39.0,2771,10.0,2543
+Buenos Aires,Chascomús,23.0,2346,38.0,4976,18.0,4223
+Buenos Aires,Cañuelas,29.0,4587,38.0,9538,30.0,7497
+Buenos Aires,9 de Julio,34.0,2914,38.0,5830,20.0,4999
+Buenos Aires,Balcarce,31.0,2587,38.0,5070,20.0,4268
+Buenos Aires,Chacabuco,32.0,2505,37.0,5344,19.0,4811
+Buenos Aires,Saladillo,25.0,1922,37.0,3785,13.0,3339
+Buenos Aires,Bolívar,30.0,2059,37.0,3857,15.0,3206
+Buenos Aires,Ayacucho,20.0,1255,36.0,2442,12.0,2150
+Buenos Aires,Lobos,29.0,2371,35.0,4668,15.0,4035
+Buenos Aires,Villarino,23.0,1829,35.0,3677,15.0,3288
+Buenos Aires,Coronel Suárez,33.0,2037,34.0,4418,22.0,3537
+Buenos Aires,Pehuajó,28.0,2438,34.0,4827,18.0,4284
+Buenos Aires,General Rodríguez,36.0,10156,33.0,20970,33.0,15698
+Buenos Aires,General Villegas,30.0,1966,32.0,4006,16.0,3428
+Buenos Aires,Lobería,19.0,932,32.0,1865,10.0,1638
+Buenos Aires,Patagones,24.0,2056,30.0,4262,15.0,3335
+Buenos Aires,Navarro,19.0,1091,30.0,2341,9.0,2082
+Buenos Aires,San Vicente,28.0,7103,30.0,14032,20.0,10952
+Buenos Aires,San Andrés de Giles,27.0,1588,29.0,3031,16.0,2583
+Buenos Aires,Berisso,25.0,5531,28.0,11779,26.0,9722
+Buenos Aires,Baradero,29.0,2257,27.0,4372,19.0,3818
+Buenos Aires,Coronel de Marina Leonardo Rosales,24.0,3470,27.0,7353,19.0,6424
+Buenos Aires,Mar Chiquita,19.0,1832,26.0,3622,11.0,3044
+Buenos Aires,General Alvear,15.0,560,26.0,1137,6.0,912
+Buenos Aires,Roque Pérez,17.0,809,25.0,1572,6.0,1316
+Buenos Aires,General Paz,15.0,808,25.0,1705,6.0,1390
+Buenos Aires,La Costa,27.0,5438,25.0,11364,21.0,10072
+Buenos Aires,Rauch,18.0,848,24.0,1761,7.0,1519
+Buenos Aires,Ramallo,12.0,2449,24.0,4707,11.0,4088
+Buenos Aires,Marcos Paz,22.0,4401,24.0,8477,18.0,7148
+Buenos Aires,Coronel Pringles,19.0,1385,24.0,2791,10.0,2166
+Buenos Aires,General Juan Madariaga,20.0,1154,23.0,2637,11.0,2375
+Buenos Aires,Carlos Casares,18.0,1251,23.0,2491,14.0,2110
+Buenos Aires,Rojas,20.0,1316,23.0,2724,9.0,2362
+Buenos Aires,Adolfo Alsina,18.0,939,23.0,1697,12.0,1437
+Buenos Aires,Magdalena,20.0,1399,23.0,2768,15.0,2260
+Buenos Aires,Bragado,18.0,2393,22.0,4807,16.0,4203
+Buenos Aires,Brandsen,20.0,1872,22.0,3997,17.0,3510
+Buenos Aires,Dolores,12.0,1832,22.0,3369,9.0,2998
+Buenos Aires,Tapalqué,14.0,628,22.0,1125,5.0,1059
+Buenos Aires,Exaltación de la Cruz,19.0,2442,21.0,4920,14.0,3860
+Buenos Aires,Tornquist,15.0,732,20.0,1549,11.0,1238
+Buenos Aires,Daireaux,16.0,1004,20.0,1986,10.0,1828
+Buenos Aires,Rivadavia,15.0,1203,20.0,2317,10.0,1873
+Buenos Aires,General Alvarado,22.0,2548,20.0,4822,19.0,4254
+Buenos Aires,Arrecifes,18.0,1861,20.0,3542,10.0,2961
+Buenos Aires,Salto,21.0,2271,20.0,4405,14.0,3794
+Buenos Aires,Coronel Dorrego,17.0,817,20.0,1609,10.0,1418
+Buenos Aires,Carmen de Areco,17.0,1019,19.0,1927,9.0,1709
+Buenos Aires,Carlos Tejedor,16.0,790,19.0,1557,9.0,1266
+Buenos Aires,Presidente Perón,22.0,7281,19.0,14476,17.0,11730
+Buenos Aires,General Viamonte,15.0,1314,19.0,2538,9.0,2039
+Buenos Aires,Monte,16.0,1387,18.0,3031,10.0,2380
+Buenos Aires,San Antonio de Areco,26.0,1524,18.0,2873,10.0,2569
+Buenos Aires,Guaminí,15.0,609,18.0,1189,8.0,1063
+Buenos Aires,Puan,14.0,725,18.0,1459,13.0,1232
+Buenos Aires,Saavedra,15.0,1037,18.0,2109,10.0,1799
+Buenos Aires,Ensenada,18.0,3599,18.0,7776,16.0,6660
+Buenos Aires,Castelli,7.0,558,17.0,1013,3.0,904
+Buenos Aires,Laprida,11.0,661,16.0,1366,5.0,1152
+Buenos Aires,General Las Heras,15.0,1046,16.0,2054,6.0,1823
+Buenos Aires,General La Madrid,12.0,624,16.0,1263,8.0,980
+Buenos Aires,General Belgrano,11.0,1205,16.0,2272,9.0,1893
+Buenos Aires,Adolfo Gonzales Chaves,13.0,695,16.0,1401,10.0,1170
+Buenos Aires,Colón,15.0,1444,16.0,2851,11.0,2561
+Buenos Aires,Leandro N. Alem,11.0,964,15.0,1838,7.0,1700
+Buenos Aires,Pila,8.0,307,15.0,592,2.0,441
+Buenos Aires,Suipacha,13.0,700,14.0,1328,6.0,1257
+Buenos Aires,Punta Indio,9.0,702,14.0,1384,6.0,1047
+Buenos Aires,General Guido,4.0,167,14.0,338,3.0,304
+Buenos Aires,Benito Juárez,11.0,1156,13.0,2277,10.0,2015
+Buenos Aires,Alberti,10.0,634,13.0,1378,6.0,1198
+Buenos Aires,General Pinto,9.0,777,13.0,1321,7.0,1175
+Buenos Aires,Capitán Sarmiento,11.0,820,12.0,1713,6.0,1441
+Buenos Aires,Maipú,9.0,637,12.0,1234,5.0,995
+Buenos Aires,Villa Gesell,11.0,1903,12.0,4267,12.0,3801
+Buenos Aires,Lezama,5.0,329,11.0,639,3.0,570
+Buenos Aires,General Arenales,12.0,867,11.0,1535,10.0,1404
+Buenos Aires,Pinamar,12.0,2232,10.0,4519,9.0,3979
+Buenos Aires,San Cayetano,7.0,416,10.0,865,3.0,747
+Buenos Aires,General Lavalle,7.0,304,9.0,636,3.0,493
+Buenos Aires,Florentino Ameghino,8.0,614,9.0,1275,7.0,1107
+Buenos Aires,Hipólito Yrigoyen,6.0,568,8.0,1110,5.0,965
+Buenos Aires,Tres Lomas,7.0,487,7.0,989,4.0,831
+Buenos Aires,Pellegrini,6.0,469,6.0,831,3.0,610
+Buenos Aires,Salliqueló,5.0,461,5.0,963,4.0,846
+Buenos Aires,Tordillo,4.0,186,5.0,298,1.0,231
+Buenos Aires,Monte Hermoso,5.0,431,3.0,942,3.0,782
+CABA,Comuna 4,75.0,10264,84.0,22520,39.0,18869
+CABA,Comuna 13,78.0,8518,76.0,17774,53.0,16311
+CABA,Comuna 12,71.0,8549,72.0,17210,39.0,14615
+CABA,Comuna 11,67.0,6829,71.0,14922,32.0,13918
+CABA,Comuna 7,65.0,7806,67.0,17292,32.0,15351
+CABA,Comuna 9,61.0,6365,64.0,14531,29.0,13545
+CABA,Comuna 10,63.0,6074,60.0,13286,27.0,12254
+CABA,Comuna 14,70.0,7462,60.0,14539,42.0,13329
+CABA,Comuna 15,50.0,6817,57.0,14068,23.0,12311
+CABA,Comuna 8,67.0,10701,55.0,23918,30.0,20127
+CABA,Comuna 3,47.0,6613,53.0,13857,36.0,12322
+CABA,Comuna 1,53.0,8847,52.0,17398,35.0,14659
+CABA,Comuna 6,48.0,6606,46.0,13889,31.0,12281
+CABA,Comuna 5,42.0,6099,41.0,13029,26.0,11616
+CABA,Comuna 2,43.0,4566,35.0,8758,26.0,9155
+Catamarca,Belén,43.0,1829,57.0,3513,27.0,3350
+Catamarca,La Paz,28.0,1653,51.0,3146,18.0,2844
+Catamarca,Capital,51.0,10297,46.0,20132,45.0,17544
+Catamarca,Tinogasta,30.0,1445,39.0,2784,19.0,2684
+Catamarca,Santa María,27.0,1595,37.0,2998,27.0,2619
+Catamarca,Capayán,26.0,1192,29.0,2244,13.0,2043
+Catamarca,Ancasti,9.0,174,28.0,334,5.0,322
+Catamarca,El Alto,19.0,274,27.0,517,10.0,485
+Catamarca,Andalgalá,17.0,1091,26.0,2037,15.0,2051
+Catamarca,Santa Rosa,7.0,852,25.0,1476,10.0,1361
+Catamarca,Pomán,13.0,687,20.0,1480,12.0,1321
+Catamarca,Ambato,12.0,267,18.0,439,5.0,401
+Catamarca,Valle Viejo,15.0,1913,18.0,3862,13.0,3346
+Catamarca,Paclín,15.0,228,13.0,512,6.0,450
+Catamarca,Fray Mamerto Esquiú,10.0,854,10.0,1651,7.0,1397
+Catamarca,Antofagasta de la Sierra,4.0,104,5.0,241,2.0,174
+Chaco,General Güemes,100.0,5042,235.0,9486,67.0,7565
+Chaco,San Fernando,169.0,23207,140.0,45514,106.0,36791
+Chaco,Libertador General San Martín,56.0,4695,100.0,8406,29.0,6903
+Chaco,Comandante Fernández,52.0,6213,67.0,12218,32.0,10680
+Chaco,Almirante Brown,35.0,2931,62.0,5089,14.0,4604
+Chaco,Maipú,25.0,1910,57.0,3468,12.0,2776
+Chaco,Quitilipi,31.0,2196,54.0,3819,13.0,3539
+Chaco,Mayor Luis J. Fontana,39.0,4070,47.0,7600,18.0,5872
+Chaco,9 de Julio,26.0,2109,44.0,3572,10.0,3053
+Chaco,25 de Mayo,22.0,2280,40.0,4543,10.0,3788
+Chaco,O'Higgins,28.0,1445,34.0,3018,9.0,2575
+Chaco,Chacabuco,26.0,2228,34.0,4114,11.0,3194
+Chaco,Bermejo,23.0,1822,31.0,3431,12.0,2793
+Chaco,San Lorenzo,15.0,1208,31.0,2119,4.0,1694
+Chaco,12 de Octubre,23.0,1530,31.0,2851,13.0,2323
+Chaco,Sargento Cabral,14.0,1292,29.0,2286,7.0,1912
+Chaco,Independencia,16.0,1620,28.0,3020,6.0,2776
+Chaco,Fray Justo Santa María de Oro,15.0,687,19.0,1305,7.0,1039
+Chaco,2 de Abril,8.0,536,17.0,895,4.0,768
+Chaco,Presidencia de la Plaza,11.0,999,16.0,1853,4.0,1510
+Chaco,General Donovan,13.0,954,16.0,1794,6.0,1513
+Chaco,General Belgrano,5.0,1007,13.0,1698,4.0,1470
+Chaco,1º de Mayo,8.0,977,12.0,1810,7.0,1262
+Chaco,Libertad,11.0,914,12.0,1682,5.0,1357
+Chaco,Tapenagá,5.0,258,10.0,505,5.0,442
+Chubut,Escalante,73.0,12121,62.0,25207,46.0,20255
+Chubut,Rawson,74.0,7579,49.0,15641,33.0,13427
+Chubut,Futaleufú,34.0,2588,28.0,5702,21.0,4656
+Chubut,Biedma,30.0,5684,27.0,12244,19.0,10407
+Chubut,Cushamen,26.0,1469,26.0,3216,19.0,2710
+Chubut,Gaiman,10.0,730,9.0,1396,9.0,1244
+Chubut,Río Senguer,8.0,402,9.0,746,8.0,517
+Chubut,Sarmiento,9.0,993,8.0,1995,4.0,1510
+Chubut,Gastre,5.0,65,5.0,108,5.0,97
+Chubut,Languiñeo,5.0,181,5.0,297,6.0,269
+Chubut,Tehuelches,4.0,330,5.0,754,4.0,546
+Chubut,Telsen,3.0,79,4.0,167,4.0,151
+Chubut,Paso de Indios,2.0,92,3.0,191,3.0,147
+Chubut,Mártires,1.0,47,2.0,74,1.0,54
+Chubut,Florentino Ameghino,1.0,122,1.0,221,1.0,157
+Corrientes,Goya,80.0,6434,95.0,12729,31.0,11020
+Corrientes,Capital,134.0,25339,95.0,47808,72.0,40759
+Corrientes,Esquina,50.0,2692,58.0,4809,15.0,4256
+Corrientes,Curuzú Cuatiá,44.0,3316,51.0,6209,17.0,5270
+Corrientes,Santo Tomé,46.0,4827,49.0,9454,22.0,7725
+Corrientes,San Luis del Palmar,40.0,1351,44.0,2392,11.0,2129
+Corrientes,Empedrado,27.0,1108,39.0,2041,8.0,1795
+Corrientes,Lavalle,37.0,3176,39.0,5545,14.0,4384
+Corrientes,Mercedes,36.0,3512,39.0,6120,14.0,4682
+Corrientes,Monte Caseros,32.0,2917,39.0,5486,14.0,4434
+Corrientes,Bella Vista,37.0,3046,37.0,5598,12.0,4349
+Corrientes,Paso de los Libres,31.0,3899,35.0,7451,14.0,6405
+Corrientes,Ituzaingó,29.0,2663,34.0,4878,14.0,4073
+Corrientes,Concepción,26.0,1970,34.0,3721,7.0,3145
+Corrientes,General Paz,29.0,1007,32.0,1916,12.0,1636
+Corrientes,San Roque,24.0,1523,28.0,2726,9.0,2356
+Corrientes,Saladas,28.0,1926,28.0,3566,10.0,3134
+Corrientes,San Martín,17.0,1078,25.0,1980,9.0,1694
+Corrientes,San Cosme,22.0,1167,22.0,2191,7.0,1708
+Corrientes,Sauce,14.0,665,18.0,1251,5.0,1114
+Corrientes,Mburucuyá,13.0,689,17.0,1317,5.0,1230
+Corrientes,San Miguel,15.0,930,17.0,1758,6.0,1480
+Corrientes,Itatí,12.0,832,13.0,1491,6.0,1164
+Corrientes,General Alvear,10.0,606,12.0,1086,4.0,936
+Corrientes,Berón de Astrada,3.0,180,5.0,301,2.0,288
+Córdoba,Capital,437.0,75118,411.0,149261,294.0,132716
+Córdoba,San Justo,158.0,12743,172.0,24255,85.0,21387
+Córdoba,Río Cuarto,142.0,15403,155.0,28900,87.0,24194
+Córdoba,Unión,90.0,6213,98.0,12013,42.0,10336
+Córdoba,Colón,96.0,17542,97.0,34951,64.0,29481
+Córdoba,Punilla,78.0,11114,82.0,22996,54.0,19945
+Córdoba,Cruz del Eje,73.0,4074,82.0,7539,22.0,6409
+Córdoba,Marcos Juárez,69.0,5493,82.0,10712,35.0,9015
+Córdoba,General San Martín,80.0,8918,80.0,16719,35.0,13699
+Córdoba,Río Primero,63.0,3712,74.0,6664,28.0,5637
+Córdoba,Río Segundo,64.0,6156,73.0,12120,46.0,10358
+Córdoba,Tercero Arriba,66.0,6687,70.0,12660,39.0,10615
+Córdoba,Santa María,70.0,8705,70.0,16655,43.0,13320
+Córdoba,Calamuchita,54.0,4331,67.0,8474,28.0,7104
+Córdoba,Juárez Celman,48.0,4041,55.0,7504,24.0,6295
+Córdoba,San Alberto,49.0,2419,54.0,4666,22.0,3958
+Córdoba,San Javier,49.0,3456,52.0,7043,19.0,5838
+Córdoba,Tulumba,33.0,816,42.0,1454,7.0,1262
+Córdoba,Ischilín,37.0,2274,41.0,4159,10.0,3859
+Córdoba,Río Seco,29.0,930,37.0,1890,8.0,1619
+Córdoba,General Roca,29.0,2064,35.0,3828,16.0,3338
+Córdoba,Totoral,25.0,1360,35.0,2627,11.0,2260
+Córdoba,Presidente Roque Sáenz Peña,33.0,2107,33.0,4130,15.0,3526
+Córdoba,Pocho,21.0,265,28.0,472,5.0,471
+Córdoba,Minas,21.0,272,25.0,499,9.0,454
+Córdoba,Sobremonte,9.0,243,14.0,468,3.0,474
+Entre Ríos,Paraná,232.0,20478,225.0,40780,141.0,34203
+Entre Ríos,Gualeguaychú,106.0,6795,111.0,13745,47.0,11683
+Entre Ríos,La Paz,82.0,4648,97.0,9094,34.0,7510
+Entre Ríos,Uruguay,86.0,6221,96.0,12543,50.0,10989
+Entre Ríos,Villaguay,79.0,3327,93.0,6258,26.0,5445
+Entre Ríos,Concordia,104.0,12822,90.0,24910,57.0,19760
+Entre Ríos,Nogoyá,72.0,2439,90.0,4731,26.0,3961
+Entre Ríos,Federación,66.0,4911,76.0,9326,29.0,7362
+Entre Ríos,Diamante,56.0,2769,56.0,5216,26.0,4404
+Entre Ríos,Federal,49.0,1861,56.0,3327,16.0,2784
+Entre Ríos,Gualeguay,47.0,3276,56.0,6359,22.0,5287
+Entre Ríos,Colón,53.0,4265,53.0,8095,25.0,6808
+Entre Ríos,Tala,36.0,1794,47.0,3601,16.0,2963
+Entre Ríos,Victoria,41.0,2257,46.0,4259,30.0,3629
+Entre Ríos,Feliciano,27.0,1063,30.0,2002,10.0,1752
+Entre Ríos,Islas del Ibicuy,22.0,911,25.0,1790,10.0,1491
+Entre Ríos,San Salvador,19.0,1212,19.0,2487,7.0,2170
+Formosa,Patiño,102.0,5896,131.0,11476,76.0,8864
+Formosa,Pirané,68.0,4928,100.0,9417,67.0,7940
+Formosa,Formosa,99.0,15299,89.0,30764,65.0,26381
+Formosa,Bermejo,47.0,1281,60.0,2371,21.0,1864
+Formosa,Pilcomayo,68.0,6377,60.0,11883,45.0,9453
+Formosa,Ramón Lista,34.0,1751,59.0,3239,14.0,2578
+Formosa,Pilagás,27.0,1315,34.0,2530,19.0,2118
+Formosa,Matacos,15.0,1346,25.0,2539,12.0,2024
+Formosa,Laishi,21.0,1254,23.0,2496,18.0,2230
+Jujuy,Dr. Manuel Belgrano,108.0,16997,87.0,36369,68.0,29775
+Jujuy,El Carmen,43.0,7967,42.0,15576,28.0,12999
+Jujuy,San Pedro,44.0,5376,41.0,10745,28.0,8540
+Jujuy,Yavi,36.0,1691,36.0,3247,8.0,2798
+Jujuy,Humahuaca,33.0,1301,35.0,2892,20.0,2366
+Jujuy,Cochinoca,28.0,979,32.0,2002,12.0,1782
+Jujuy,Ledesma,31.0,5815,27.0,11518,17.0,9498
+Jujuy,Palpalá,21.0,3606,22.0,7650,13.0,6532
+Jujuy,Tilcara,16.0,772,18.0,1787,8.0,1565
+Jujuy,Santa Catalina,15.0,214,16.0,350,9.0,304
+Jujuy,Santa Bárbara,14.0,1370,15.0,2848,10.0,2152
+Jujuy,Tumbaya,15.0,277,15.0,631,6.0,468
+Jujuy,Rinconada,12.0,118,13.0,292,6.0,187
+Jujuy,Susques,9.0,318,10.0,604,8.0,483
+Jujuy,Valle Grande,6.0,138,8.0,332,6.0,273
+Jujuy,San Antonio,6.0,393,6.0,820,2.0,617
+La Pampa,Capital,61.0,6023,42.0,12927,37.0,10902
+La Pampa,Maracó,26.0,3804,25.0,7633,22.0,6334
+La Pampa,Utracán,12.0,975,14.0,2084,10.0,1668
+La Pampa,Realicó,9.0,910,12.0,1924,11.0,1672
+La Pampa,Rancul,10.0,625,11.0,1281,9.0,1164
+La Pampa,Conhelo,10.0,764,10.0,1567,10.0,1227
+La Pampa,Chapaleufú,9.0,707,9.0,1353,9.0,1136
+La Pampa,Atreucó,8.0,540,8.0,1146,6.0,1002
+La Pampa,Puelén,8.0,776,8.0,1576,6.0,1178
+La Pampa,Toay,7.0,1140,7.0,2436,4.0,1773
+La Pampa,Guatraché,5.0,495,7.0,894,6.0,827
+La Pampa,Loventué,6.0,480,7.0,993,7.0,858
+La Pampa,Quemú Quemú,5.0,417,7.0,825,5.0,807
+La Pampa,Catriló,5.0,468,6.0,1019,4.0,794
+La Pampa,Hucal,5.0,347,5.0,693,4.0,617
+La Pampa,Trenel,4.0,311,4.0,580,4.0,495
+La Pampa,Chical Co,3.0,86,3.0,180,2.0,163
+La Pampa,Caleu Caleu,2.0,141,3.0,325,1.0,283
+La Pampa,Curacó,2.0,69,2.0,125,2.0,90
+La Pampa,Chalileo,1.0,155,2.0,354,2.0,270
+La Pampa,Limay Mahuida,2.0,24,2.0,46,1.0,24
+La Pampa,Lihuel Calel,1.0,32,1.0,52,1.0,44
+La Rioja,Capital,91.0,11177,84.0,23293,44.0,20533
+La Rioja,Rosario Vera Peñaloza,21.0,953,34.0,1900,21.0,1616
+La Rioja,Chilecito,30.0,3340,31.0,7038,19.0,6402
+La Rioja,General Ortiz de Ocampo,9.0,384,29.0,765,7.0,696
+La Rioja,General Juan Facundo Quiroga,19.0,242,25.0,406,19.0,417
+La Rioja,Chamical,13.0,926,24.0,1589,15.0,1472
+La Rioja,General San Martín,14.0,287,23.0,643,16.0,550
+La Rioja,General Belgrano,17.0,434,20.0,784,15.0,728
+La Rioja,General Felipe Varela,16.0,605,18.0,1249,6.0,1001
+La Rioja,Ángel Vicente Peñaloza,10.0,176,16.0,392,10.0,296
+La Rioja,Famatina,13.0,357,14.0,757,5.0,711
+La Rioja,Arauco,14.0,977,13.0,1915,9.0,1593
+La Rioja,Independencia,8.0,144,10.0,291,8.0,257
+La Rioja,Castro Barros,6.0,285,7.0,626,3.0,511
+La Rioja,Vinchina,6.0,144,7.0,294,4.0,257
+La Rioja,San Blas de Los Sauces,6.0,241,7.0,501,4.0,422
+La Rioja,General Lamadrid,2.0,107,2.0,191,1.0,187
+La Rioja,Sanagasta,1.0,165,1.0,361,1.0,270
+Mendoza,San Rafael,161.0,12474,130.0,24756,54.0,19958
+Mendoza,Guaymallén,107.0,18417,87.0,36996,47.0,29798
+Mendoza,Maipú,84.0,13143,69.0,26442,32.0,21528
+Mendoza,Godoy Cruz,87.0,9703,67.0,19838,33.0,16701
+Mendoza,Capital,75.0,5943,62.0,11563,61.0,9394
+Mendoza,San Martín,82.0,8360,62.0,17257,24.0,13262
+Mendoza,Luján de Cuyo,63.0,10136,56.0,20822,25.0,17463
+Mendoza,Las Heras,81.0,14464,55.0,28992,28.0,23685
+Mendoza,Lavalle,62.0,3310,46.0,6674,17.0,5019
+Mendoza,General Alvear,56.0,2910,43.0,6260,12.0,4846
+Mendoza,Tunuyán,42.0,3744,31.0,7833,10.0,6153
+Mendoza,Rivadavia,43.0,3794,31.0,7683,11.0,6036
+Mendoza,San Carlos,45.0,2533,30.0,5109,12.0,4018
+Mendoza,Junín,40.0,2674,28.0,5299,11.0,4319
+Mendoza,Tupungato,25.0,2724,22.0,5685,10.0,4481
+Mendoza,Santa Rosa,34.0,1270,22.0,2509,4.0,1897
+Mendoza,Malargüe,29.0,2050,22.0,4345,12.0,3426
+Mendoza,La Paz,13.0,757,11.0,1499,3.0,1108
+Misiones,Guaraní,93.0,6057,143.0,11433,61.0,8836
+Misiones,Capital,139.0,23856,129.0,47460,86.0,37696
+Misiones,Oberá,99.0,8215,108.0,16152,67.0,12528
+Misiones,Cainguás,88.0,4433,99.0,8762,59.0,6766
+Misiones,General Manuel Belgrano,70.0,3827,87.0,6918,50.0,5169
+Misiones,Iguazú,78.0,7515,80.0,14290,29.0,10929
+Misiones,San Ignacio,71.0,4524,79.0,8670,43.0,6716
+Misiones,San Pedro,49.0,3002,79.0,5727,33.0,4161
+Misiones,Eldorado,61.0,6159,70.0,12100,29.0,9635
+Misiones,25 de Mayo,45.0,2293,68.0,4288,35.0,3286
+Misiones,Leandro N. Alem,56.0,3175,65.0,6082,39.0,4879
+Misiones,Libertador General San Martín,59.0,3700,63.0,6927,30.0,5525
+Misiones,San Javier,34.0,1614,40.0,3294,10.0,2470
+Misiones,Montecarlo,36.0,2622,39.0,5313,18.0,4258
+Misiones,Apóstoles,33.0,3676,34.0,6783,18.0,5453
+Misiones,Candelaria,23.0,2578,30.0,4979,14.0,3937
+Misiones,Concepción,14.0,751,21.0,1384,4.0,1152
+Neuquén,Confluencia,147.0,25358,160.0,52500,86.0,42174
+Neuquén,Zapala,27.0,2610,30.0,5480,7.0,4533
+Neuquén,Lácar,19.0,2102,24.0,4460,9.0,3818
+Neuquén,Huiliches,18.0,1278,19.0,2530,6.0,1973
+Neuquén,Chos Malal,10.0,937,18.0,2162,4.0,1701
+Neuquén,Minas,9.0,571,17.0,1061,6.0,831
+Neuquén,Pehuenches,11.0,1979,17.0,4093,8.0,3242
+Neuquén,Aluminé,12.0,638,13.0,1208,6.0,1021
+Neuquén,Ñorquín,11.0,327,13.0,646,5.0,522
+Neuquén,Catán Lil,10.0,172,12.0,368,1.0,258
+Neuquén,Loncopué,6.0,491,11.0,927,2.0,729
+Neuquén,Picunches,9.0,533,10.0,1097,2.0,793
+Neuquén,Añelo,6.0,1340,9.0,2480,6.0,1881
+Neuquén,Los Lagos,7.0,856,9.0,1861,6.0,1466
+Neuquén,Collón Curá,5.0,264,7.0,535,1.0,461
+Neuquén,Picún Leufú,5.0,285,7.0,631,2.0,445
+Río Negro,General Roca,158.0,20946,165.0,43425,87.0,35515
+Río Negro,Bariloche,72.0,8198,71.0,17315,47.0,13885
+Río Negro,Adolfo Alsina,40.0,3315,35.0,7124,21.0,6046
+Río Negro,Avellaneda,24.0,2442,29.0,4940,14.0,4126
+Río Negro,San Antonio,14.0,1940,15.0,4166,8.0,3416
+Río Negro,25 de Mayo,13.0,999,14.0,1877,9.0,1607
+Río Negro,Pilcaniyeu,8.0,442,13.0,1107,5.0,821
+Río Negro,Pichi Mahuida,9.0,983,10.0,1943,4.0,1439
+Río Negro,Conesa,7.0,444,9.0,840,2.0,630
+Río Negro,El Cuy,7.0,384,9.0,901,8.0,675
+Río Negro,Ñorquinco,7.0,77,9.0,141,3.0,127
+Río Negro,Valcheta,6.0,250,8.0,457,4.0,367
+Río Negro,9 de Julio,8.0,174,7.0,408,6.0,321
+Salta,Capital,182.0,34922,157.0,72054,127.0,59245
+Salta,General José de San Martín,107.0,13673,108.0,25874,44.0,20452
+Salta,Rivadavia,100.0,3471,104.0,6427,16.0,4929
+Salta,Orán,75.0,11589,66.0,22746,27.0,18047
+Salta,Anta,55.0,4820,57.0,9429,22.0,7601
+Salta,Santa Victoria,38.0,671,45.0,1436,7.0,1218
+Salta,Rosario de la Frontera,34.0,2105,33.0,4146,10.0,3302
+Salta,Rosario de Lerma,32.0,3433,33.0,6604,10.0,5208
+Salta,General Güemes,30.0,3485,27.0,6917,12.0,5526
+Salta,Metán,29.0,3052,27.0,5695,14.0,4488
+Salta,Iruya,23.0,496,26.0,930,6.0,785
+Salta,San Carlos,21.0,508,21.0,1102,5.0,812
+Salta,Cerrillos,22.0,3888,18.0,8047,9.0,6079
+Salta,Chicoana,18.0,1448,18.0,3014,6.0,2568
+Salta,Cachi,16.0,597,16.0,1236,5.0,883
+Salta,Molinos,14.0,391,14.0,837,6.0,706
+Salta,Cafayate,11.0,1056,10.0,2378,6.0,1887
+Salta,Guachipas,7.0,225,10.0,403,2.0,332
+Salta,La Caldera,10.0,691,9.0,1430,3.0,1076
+Salta,La Viña,8.0,551,9.0,1108,3.0,909
+Salta,La Poma,8.0,130,8.0,260,2.0,234
+Salta,Los Andes,9.0,651,8.0,1130,4.0,923
+Salta,La Candelaria,6.0,434,7.0,904,3.0,755
+San Juan,Capital,56.0,5580,59.0,10619,50.0,9248
+San Juan,Rawson,37.0,8521,49.0,16891,24.0,14120
+San Juan,Rivadavia,34.0,6002,35.0,11692,17.0,9610
+San Juan,Jáchal,32.0,1531,34.0,2781,27.0,2398
+San Juan,Pocito,26.0,5169,27.0,10435,14.0,8555
+San Juan,Caucete,23.0,3016,26.0,5636,20.0,5029
+San Juan,Chimbas,21.0,7085,26.0,13494,19.0,11469
+San Juan,Sarmiento,23.0,2034,26.0,3853,20.0,3304
+San Juan,25 de Mayo,22.0,1656,22.0,2998,17.0,2605
+San Juan,Valle Fértil,19.0,561,21.0,963,20.0,801
+San Juan,Santa Lucía,16.0,4049,18.0,7756,9.0,6279
+San Juan,Calingasta,16.0,778,17.0,1476,14.0,1116
+San Juan,Iglesia,11.0,564,14.0,1084,11.0,908
+San Juan,Albardón,13.0,2088,13.0,4253,8.0,3543
+San Juan,San Martín,12.0,1122,12.0,2165,5.0,1718
+San Juan,Angaco,12.0,690,12.0,1380,8.0,1164
+San Juan,9 de Julio,5.0,916,5.0,1704,2.0,1390
+San Juan,Ullum,2.0,446,2.0,864,1.0,704
+San Juan,Zonda,2.0,463,2.0,881,2.0,729
+San Luis,Juan Martín de Pueyrredón,95.0,13917,110.0,28921,109.0,27055
+San Luis,General Pedernera,58.0,8366,69.0,17217,67.0,15346
+San Luis,Ayacucho,15.0,1409,44.0,2770,37.0,2471
+San Luis,Junín,20.0,2051,31.0,4272,37.0,3956
+San Luis,Libertador General San Martín,10.0,231,27.0,445,34.0,444
+San Luis,Belgrano,7.0,320,25.0,651,26.0,545
+San Luis,Chacabuco,13.0,1405,25.0,2742,25.0,2612
+San Luis,Coronel Pringles,12.0,839,23.0,1710,27.0,1641
+San Luis,Gobernador Dupuy,13.0,913,14.0,1708,17.0,1593
+Santa Cruz,Güer Aike,37.0,7916,46.0,16392,34.0,13731
+Santa Cruz,Deseado,37.0,7817,45.0,16156,30.0,13468
+Santa Cruz,Lago Argentino,7.0,1638,9.0,3312,7.0,2596
+Santa Cruz,Corpen Aike,5.0,1051,6.0,1949,6.0,1497
+Santa Cruz,Lago Buenos Aires,4.0,965,5.0,1616,4.0,1174
+Santa Cruz,Río Chico,3.0,450,4.0,874,3.0,653
+Santa Cruz,Magallanes,4.0,802,3.0,1739,3.0,1324
+Santa Fe,Rosario,343.0,69305,342.0,136909,256.0,111326
+Santa Fe,La Capital,194.0,30729,175.0,60178,128.0,51318
+Santa Fe,General Obligado,129.0,12248,155.0,22397,67.0,19095
+Santa Fe,Castellanos,126.0,10736,124.0,20593,54.0,17437
+Santa Fe,San Cristóbal,105.0,4192,112.0,8274,45.0,6990
+Santa Fe,Las Colonias,103.0,5996,107.0,11728,43.0,10201
+Santa Fe,General López,96.0,10557,104.0,20764,60.0,17525
+Santa Fe,Vera,87.0,3527,92.0,6546,29.0,5536
+Santa Fe,9 de Julio,61.0,1893,77.0,3636,16.0,3285
+Santa Fe,San Jerónimo,53.0,4846,64.0,9086,27.0,7615
+Santa Fe,San Lorenzo,51.0,11675,58.0,22850,42.0,17689
+Santa Fe,San Martín,47.0,3655,53.0,7148,22.0,5857
+Santa Fe,San Justo,43.0,2666,50.0,5112,18.0,4294
+Santa Fe,Iriondo,39.0,4037,50.0,7768,24.0,6189
+Santa Fe,Constitución,40.0,4760,45.0,9370,32.0,8501
+Santa Fe,San Javier,35.0,2138,40.0,4011,14.0,3004
+Santa Fe,Caseros,28.0,4188,37.0,8294,30.0,7108
+Santa Fe,Belgrano,17.0,2537,28.0,4903,15.0,4293
+Santa Fe,Garay,20.0,1662,22.0,2920,8.0,2238
+Santiago del Estero,Capital,143.0,19285,113.0,37231,98.0,30377
+Santiago del Estero,Banda,120.0,11701,105.0,21600,66.0,17110
+Santiago del Estero,Copo,33.0,2720,79.0,4966,20.0,4367
+Santiago del Estero,Pellegrini,51.0,1854,72.0,3634,40.0,2937
+Santiago del Estero,Moreno,46.0,3190,72.0,5635,26.0,5178
+Santiago del Estero,Figueroa,54.0,1488,70.0,2803,34.0,2471
+Santiago del Estero,Río Hondo,67.0,4465,68.0,8569,47.0,6856
+Santiago del Estero,Alberdi,36.0,1595,58.0,2854,22.0,2369
+Santiago del Estero,General Taboada,44.0,3313,52.0,6042,14.0,5394
+Santiago del Estero,Avellaneda,30.0,1917,52.0,3527,26.0,3231
+Santiago del Estero,Juan Felipe Ibarra,31.0,1493,49.0,3004,18.0,2585
+Santiago del Estero,Choya,40.0,2641,48.0,5276,32.0,4520
+Santiago del Estero,Loreto,52.0,1517,47.0,3051,30.0,2561
+Santiago del Estero,Ojo de Agua,29.0,989,45.0,1714,10.0,1633
+Santiago del Estero,Quebrachos,27.0,972,43.0,1585,15.0,1324
+Santiago del Estero,Jiménez,27.0,1298,39.0,2376,32.0,2055
+Santiago del Estero,Robles,46.0,3873,38.0,7173,24.0,5982
+Santiago del Estero,Salavina,28.0,880,38.0,1746,20.0,1654
+Santiago del Estero,San Martín,27.0,792,36.0,1602,20.0,1480
+Santiago del Estero,Atamisqui,26.0,1058,26.0,2168,13.0,1880
+Santiago del Estero,Guasayán,18.0,644,23.0,1095,15.0,941
+Santiago del Estero,Sarmiento,10.0,367,17.0,722,8.0,624
+Santiago del Estero,Rivadavia,12.0,352,16.0,649,4.0,539
+Santiago del Estero,Silípica,14.0,591,16.0,1173,14.0,1076
+Santiago del Estero,Aguirre,10.0,577,13.0,1064,5.0,941
+Santiago del Estero,Belgrano,7.0,744,12.0,1293,5.0,1074
+Santiago del Estero,Mitre,5.0,79,10.0,143,4.0,160
+Tucumán,Capital,189.0,31554,138.0,60342,146.0,50598
+Tucumán,Cruz Alta,89.0,15033,76.0,29374,53.0,23883
+Tucumán,Leales,73.0,4006,73.0,7892,51.0,6716
+Tucumán,Burruyacú,57.0,3052,57.0,6034,44.0,4942
+Tucumán,Simoca,52.0,2208,52.0,4427,33.0,3591
+Tucumán,Tafí Viejo,55.0,10927,49.0,21744,39.0,17829
+Tucumán,Chicligasta,44.0,5424,41.0,10719,30.0,8977
+Tucumán,Monteros,42.0,4647,40.0,9280,25.0,7910
+Tucumán,Lules,37.0,6080,32.0,12694,23.0,9951
+Tucumán,Yerba Buena,34.0,5998,32.0,11860,29.0,10036
+Tucumán,Graneros,30.0,1005,30.0,1880,24.0,1613
+Tucumán,Río Chico,30.0,3906,30.0,7740,26.0,6483
+Tucumán,Trancas,25.0,1522,25.0,2854,18.0,2478
+Tucumán,Tafí del Valle,24.0,1326,24.0,2606,12.0,2135
+Tucumán,Famaillá,24.0,2979,23.0,5489,16.0,4607
+Tucumán,Juan Bautista Alberdi,19.0,2023,19.0,4124,13.0,3462
+Tucumán,La Cocha,17.0,1302,18.0,2557,13.0,2282
